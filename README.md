@@ -1,6 +1,6 @@
-# Transpilador Semántico Multiparadigma - MVP
+# Transpilador Semántico Multiparadigma 
 
-Este proyecto es un **Motor de Transpilación Semántica Universal** en etapa de Producto Mínimo Viable (MVP). Su objetivo principal es resolver la problemática del aislamiento estructural de datos (Vendor Lock-in) al exportar documentos de plataformas basadas en bloques (como Notion) o formatos enriquecidos (.docx, HTML, PDF) hacia estándares abiertos de texto plano con marcado ligero (Markdown), garantizando que no exista pérdida de información.
+Este proyecto es un **Motor de Transpilación Semántica Universal** en etapa de Producto Mínimo Viable (MVP).
 
 La arquitectura del sistema destaca por la hibridación de paradigmas de programación en un pipeline desacoplado:
 1.  **Programación Orientada a Objetos (POO):** Para el modelado jerárquico del documento en memoria a través de un Árbol de Sintaxis Abstracta (AST) universal.
