@@ -1,0 +1,30 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de depuración y temporales locales
+scratch/
+.agents/
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Archivos de entrada y salida de datos (opcional, si deseas subirlos vacíos)
+# entrada/*
+# !entrada/.gitkeep
+# salida/*
+# !salida/.gitkeep
